@@ -1,6 +1,7 @@
 Welcome to the spring-unsolved-list-APIs-project wiki!
 
 ## 목차
+![image](https://github.com/readable-ko/unsolved-list-APIs-project/assets/70497430/827f036e-4323-4658-9e4a-7f0b51d4e309)
 
 ### 1. 서비스
 * [기술상세](https://github.com/readable-ko/spring-unsolved-list-APIs-project/wiki/기술-상세)
